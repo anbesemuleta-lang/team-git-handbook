@@ -1,16 +1,16 @@
 # Git Branching
 
-A branch is a separate workspace.
+Branching allows developers to work independently.
 
-Branches help developers work independently.
+It creates a separate line of development.
 
-They protect the main branch.
+Developers can work without changing main.
 
-Developers can create different branches.
+Branches support teamwork.
 
-Branches make teamwork easier.
+They make software development easier.
 
-## Example Commands
+## Examples
 
 git branch
-git switch -c feature/test
+git switch -c feature/branching
