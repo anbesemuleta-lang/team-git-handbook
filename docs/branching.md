@@ -13,4 +13,4 @@ They make software development easier.
 ## Examples
 
 git branch
-git switch -c feature/branching
+git switch -c feature/branchingGit branching supports teamwork.
