@@ -1,4 +1,4 @@
-# team-git-handbook
+git add README# team-git-handbook
 
 # team-git-handbook
 
